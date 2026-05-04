@@ -1,0 +1,19 @@
+# 認証情報
+.env
+*.pem
+*.key
+
+# Claude Code設定（ローカル設定は上げない）
+.claude/settings.local.json
+
+# セッションファイル
+/tmp/claude_immune_session.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS
+.DS_Store
